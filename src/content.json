@@ -1,9 +1,9 @@
 {
   "profile": {
     "name": "Abed FX",
-    "role": "Graphic Designer · Visual Identity",
-    "bio": "I design ideas and build visual identities. Logos, branding, print and more, always with an extraordinary touch.",
-    "since": "EST. 2023",
+    "role": "Self-taught · Visual Identities · Prints and Advertisements · Social Media",
+    "bio": "I’m a self-taught graphic designer specialized in visual identity and social media design. I create logos and implement typography, study reference and deliver projects, Print ideas and create new ones. And I learn something new with every brief.",
+    "since": "EST. 2021",
     "avatar": "./assets/avatar.jpg"
   },
   "portfolio": {
@@ -13,15 +13,91 @@
     "cover": "./assets/portfolio-cover.jpg"
   },
   "links": [
-    {"name":"Instagram","description":"Follow the work in progress, drafts and finished pieces.","label":"FOLLOW","url":"https://www.instagram.com/its.abedfx/","icon":"instagram"},
-    {"name":"Behance","description":"The full portfolio — identities and finished projects.","label":"VIEW WORK","url":"https://www.behance.net/abedfx","icon":"behance"},
-    {"name":"Pinterest","description":"Moodboards, references and visual inspiration I collect.","label":"BROWSE","url":"https://pinterest.com/its_abedfx/","icon":"pinterest"},
-    {"name":"LinkedIn","description":"Connect with me professionally.","label":"CONNECT","url":"https://www.linkedin.com/in/abed-al-hamid-mnawar-232111301/","icon":"linkedin"}
+    {
+      "name": "Instagram",
+      "description": "Follow the work in progress, drafts and finished pieces.",
+      "label": "FOLLOW",
+      "url": "https://www.instagram.com/its.abedfx/",
+      "icon": "instagram"
+    },
+    {
+      "name": "Behance",
+      "description": "The full portfolio — identities and finished projects.",
+      "label": "VIEW WORK",
+      "url": "https://www.behance.net/abedfx",
+      "icon": "behance"
+    },
+    {
+      "name": "Pinterest",
+      "description": "Moodboards, references and visual inspiration I collect.",
+      "label": "BROWSE",
+      "url": "https://pinterest.com/its_abedfx/",
+      "icon": "pinterest"
+    },
+    {
+      "name": "LinkedIn",
+      "description": "Connect with me professionally.",
+      "label": "CONNECT",
+      "url": "https://www.linkedin.com/in/abed-al-hamid-mnawar-232111301/",
+      "icon": "linkedin"
+    }
   ],
   "contact": {
     "phone": "+963 967 438 580",
     "whatsapp": "https://wa.me/963967438580",
     "email": "abedmnawar18@gmail.com",
     "instagram": "https://www.instagram.com/its.abedfx/"
-  }
+  },
+  "stats": [
+    {
+      "n": 10,
+      "plus": true,
+      "label": "projects delivered"
+    },
+    {
+      "n": 5,
+      "plus": true,
+      "label": "years of experience"
+    },
+    {
+      "n": 2021,
+      "label": "year I started teaching myself"
+    }
+  ],
+  "hand": [
+    {
+      "title": "Visual identities",
+      "text": "Logos, colour and type that hold together from a favicon to a shopfront.",
+      "icon": "spades"
+    },
+    {
+      "title": "Social media",
+      "text": "Single posts and full campaigns built to be recognised mid-scroll.",
+      "icon": "hearts"
+    },
+    {
+      "title": "Posters",
+      "text": "One loud idea per sheet, made for walls and feeds.",
+      "icon": "diamonds"
+    },
+    {
+      "title": "Print design",
+      "text": "Flyers, signs and banners, business cards, stationery, wallpapers, stickers and merch.",
+      "icon": "clubs"
+    },
+    {
+      "title": "Pixel art",
+      "text": "Small, simple drawings, one pixel at a time.",
+      "icon": "jokers"
+    }
+  ],
+  "print": [
+    "Flyers",
+    "Signs & banners",
+    "Business cards",
+    "Wallpapers",
+    "Product stickers",
+    "Stationery",
+    "Merch"
+  ]
 }
