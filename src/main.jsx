@@ -126,7 +126,7 @@ function App() {
       <header className="hero reveal">
         <div className="avatar-frame"><img src={avatarImage} alt="Abed Al-Hamid" /></div>
         <div className="role">{profile.role} · {profile.since}</div>
-        <h1>I design identities, build project, and print ideas.</h1>
+        <h1>I design identities,build projects,and print ideas.</h1>
         <p className="bio">{profile.bio}</p>
         <nav className="socials" aria-label="Social links">
           {links.map(l => <a key={l.name} href={l.url} aria-label={l.name} target="_blank" rel="noreferrer"><Icon name={l.icon} /></a>)}
